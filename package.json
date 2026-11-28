@@ -1,0 +1,55 @@
+{
+  "name": "haramain-journey",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.19.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "next dev --turbo",
+    "whatsapp": "node scripts/whatsapp-server.mjs",
+    "build": "prisma generate && next build",
+    "postinstall": "prisma generate",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e:browser": "playwright test",
+    "test:e2e:browser:ui": "playwright test --ui",
+    "mobile:start": "pnpm --dir apps/mobile start",
+    "mobile:typecheck": "pnpm --dir apps/mobile typecheck",
+    "mobile:doctor": "cd apps/mobile && pnpm dlx expo-doctor@1.20.4"
+  },
+  "dependencies": {
+    "@googlemaps/js-api-loader": "2.1.1",
+    "@prisma/adapter-pg": "^7.10.0",
+    "@prisma/client": "^7.10.0",
+    "@sentry/nextjs": "10.75.0",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.6.1",
+    "jose": "^6.2.12",
+    "next": "^16.3.8",
+    "pg": "^8.16.3",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/google.maps": "3.66.3",
+    "@types/node": "^24.10.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.3.8",
+    "prisma": "^7.10.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}

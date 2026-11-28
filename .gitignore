@@ -1,0 +1,12 @@
+node_modules/
+.next/
+coverage/
+.env
+.env.local
+*.log
+src/generated/prisma/
+.expo/
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/.eas/
+whatsapp-session/
